@@ -1,0 +1,4 @@
+Model,Configuration,Training Accuracy,Validation Accuracy,Generalization Gap,Macro Precision,Macro Recall,Macro F1,Training Runtime (s)
+Tuned MLP Neural Network,"hidden_layer_sizes=(64, 32), alpha=0.0001, early_stopping=True",0.975,0.425,0.55,0.49568441886442427,0.421875,0.4386023140156843,0.4894235134124756
+Tuned SVM,"kernel='rbf', C=10.0, gamma=0.001",0.9875,0.42083333333333334,0.5666666666666667,0.4714063176966403,0.4140625,0.42184450701842574,0.05337333679199219
+Tuned Random Forest,"n_estimators=400, max_depth=None, min_samples_leaf=1",1.0,0.4083333333333333,0.5916666666666667,0.5113253940840148,0.390625,0.3883434564744812,0.49505114555358887
